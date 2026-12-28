@@ -1,6 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import AppLayout from './layouts/AppLayout.jsx'
-import { ProjectsProvider } from './hooks/projectHooks.js'
+import { ProjectsProvider } from './hooks/useProjects.js'
 import ProjectDetailsPage from './pages/ProjectDetailsPage.jsx'
 import ProjectsPage from './pages/ProjectsPage.jsx'
 

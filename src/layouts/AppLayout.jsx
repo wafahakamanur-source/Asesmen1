@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Sidebar from '../components/Sidebar.jsx'
 import Icon from '../components/Icon.jsx'
-import { useProjects } from '../hooks/projectHooks.js'
+import { useProjects } from '../hooks/useProjects.js'
 import '../styles/app.css'
 
 export default function AppLayout({ children }) {

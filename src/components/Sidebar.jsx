@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router-dom'
-import { useProjects } from '../hooks/projectHooks.js'
+import { useProjects } from '../hooks/useProjects.js'
 import Icon from './Icon.jsx'
 
 export default function Sidebar() {

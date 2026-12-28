@@ -111,7 +111,7 @@ const clients = [
 ]
 
 const categories = ['Brand identity', 'Web design', 'Product design', 'Marketing']
-const statuses = ['In progress', 'Planning', 'Completed', 'In progress', 'On hold']
+const statuses = ['In progress', 'Planning', 'Completed', 'On hold']
 
 function futureDate(offset) {
   const date = new Date()
@@ -145,7 +145,6 @@ function fromPost(post, index) {
   const progress = Number(post.progress)
   const team = Number(post.team)
   const hasEditableProjectData = post.client !== undefined || post.category !== undefined
-
 
   return {
     id: String(post.id),

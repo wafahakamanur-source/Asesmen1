@@ -1,4 +1,4 @@
-import { statusClass } from '../hooks/projectHooks.js'
+import { statusClass } from '../hooks/projectConstants.js'
 import { labelStatus } from '../utils/projectLabels.js'
 
 export function StatusBadge({ status }) {

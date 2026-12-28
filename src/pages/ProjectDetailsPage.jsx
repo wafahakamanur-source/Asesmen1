@@ -1,4 +1,4 @@
-import { useProjectDetails } from '../hooks/projectHooks.js'
+import { useProjectDetails } from '../hooks/useProjectDetails.js'
 import ProjectDetailsPageView from './ProjectDetailsPageView.jsx'
 
 export default function ProjectDetailsPage(props) {

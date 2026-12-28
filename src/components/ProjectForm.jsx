@@ -1,4 +1,5 @@
-import { STATUSES, TEAMS, useProjectForm } from '../hooks/projectHooks.js'
+import { STATUSES, TEAMS } from '../hooks/projectConstants.js'
+import { useProjectForm } from '../hooks/useProjectForm.js'
 import { labelCategory, labelTeam, labelStatus } from '../utils/projectLabels.js'
 import Icon from './Icon.jsx'
 

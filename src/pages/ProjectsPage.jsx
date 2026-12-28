@@ -1,4 +1,5 @@
-import { STATUSES, useProjectsPage } from '../hooks/projectHooks.js'
+import { STATUSES } from '../hooks/projectConstants.js'
+import { useProjectsPage } from '../hooks/useProjectsPage.js'
 import ProjectsPageView from './ProjectsPageView.jsx'
 
 export default function ProjectsPage(props) {
